@@ -15,4 +15,4 @@ Route::get('/login', function () {
 
 
 Route::get('/', [NotificationController::class, 'index'])->name('notifications.index');
-
+Route::view('/uc03-uc04', 'uc03_uc04_prototype');
